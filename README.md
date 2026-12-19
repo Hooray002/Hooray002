@@ -25,22 +25,7 @@
   <img alt="About Hooray" src="./assets/bento-dark.svg" width="100%" />
 </picture>
 
-<br />
-<br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
-  <img alt="Featured Projects" src="./assets/projects-dark.svg" width="100%" />
-</picture>
-
-<p align="center">
-  <sub>
-    <a href="https://imhooray.cn"><b>Hooray Blog (imhooray.cn)</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Hooray002/Heima-Fastapi-news-project"><b>Heima-Fastapi-news-project</b></a>
-  </sub>
-</p>
 
 <br />
 
