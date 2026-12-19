@@ -17,9 +17,8 @@
   </a>
   <img src="https://img.shields.io/badge/Status-ONLINE-34D399?style=for-the-badge&labelColor=1E293B" alt="Status Online" />
   <img src="https://img.shields.io/badge/Vibe-Tech%20Enthusiast-FBBF24?style=for-the-badge&labelColor=1E293B" alt="Tech Enthusiast" />
-</p>
 
-<br />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
@@ -29,6 +28,7 @@
 
 
 
+<br />
 <br />
 
 <picture>
