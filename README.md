@@ -19,6 +19,8 @@
   <img src="https://img.shields.io/badge/Vibe-Tech%20Enthusiast-FBBF24?style=for-the-badge&labelColor=1E293B" alt="Tech Enthusiast" />
 </p>
 
+<br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
