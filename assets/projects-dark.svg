@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <linearGradient id="cGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B35"/><stop offset="100%" stop-color="#FF8A5C"/>
+    </linearGradient>
+    <linearGradient id="cGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="cGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B35"/><stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  
+  <g>
+    <rect x="0" y="0" width="286" height="210" rx="16" fill="#1E293B"/>
+    <rect x="0" y="0" width="286" height="210" rx="16" fill="rgba(15, 23, 42, 0.72)"/>
+    <rect x="20" y="20" width="38" height="3" rx="1.5" fill="url(#cGrad1)"/>
+    <text x="266" y="28" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#FF6B35" opacity="0.85">01</text>
+    <text x="20" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#F1F5F9">Hooray Blog</text>
+    <text x="20" y="73" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#8090A8">imhooray.cn</text>
+    <text x="20" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">My personal digital garden for</text>
+    <text x="20" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">tech notes, experiments and an</text>
+    <text x="20" y="141" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">AI companion.</text>
+    <rect x="20" y="166" width="48" height="22" rx="11" fill="rgba(255, 107, 53, 0.12)" stroke="rgba(255, 107, 53, 0.30)" stroke-width="1"/><text x="44.0" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#FF8A5C">#Blog</text><rect x="74" y="166" width="41" height="22" rx="11" fill="rgba(124, 58, 237, 0.14)" stroke="rgba(167, 139, 250, 0.30)" stroke-width="1"/><text x="94.5" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#a78bfa">#Web</text><rect x="121" y="166" width="35" height="22" rx="11" fill="rgba(52, 211, 153, 0.12)" stroke="rgba(52, 211, 153, 0.30)" stroke-width="1"/><text x="138.5" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#34D399">#AI</text>
+    <rect x="0.5" y="0.5" width="285" height="209" rx="15.5" fill="none" stroke="#334155" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="307" y="0" width="286" height="210" rx="16" fill="#1E293B"/>
+    <rect x="307" y="0" width="286" height="210" rx="16" fill="rgba(15, 23, 42, 0.72)"/>
+    <rect x="327" y="20" width="38" height="3" rx="1.5" fill="url(#cGrad2)"/>
+    <text x="573" y="28" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#7C3AED" opacity="0.85">02</text>
+    <text x="327" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#F1F5F9">FastAPI News</text>
+    <text x="327" y="73" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#8090A8">Heima-Fastapi-news-project</text>
+    <text x="327" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">Hands-on practice building a</text>
+    <text x="327" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">modern news platform and</text>
+    <text x="327" y="141" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">sharing learning notes.</text>
+    <rect x="327" y="166" width="60" height="22" rx="11" fill="rgba(255, 107, 53, 0.12)" stroke="rgba(255, 107, 53, 0.30)" stroke-width="1"/><text x="357.0" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#FF8A5C">#Python</text><rect x="393" y="166" width="85" height="22" rx="11" fill="rgba(124, 58, 237, 0.14)" stroke="rgba(167, 139, 250, 0.30)" stroke-width="1"/><text x="435.5" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#a78bfa">#OpenSource</text><rect x="484" y="166" width="41" height="22" rx="11" fill="rgba(251, 191, 36, 0.12)" stroke="rgba(251, 191, 36, 0.30)" stroke-width="1"/><text x="504.5" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#FBBF24">#Web</text>
+    <rect x="307.5" y="0.5" width="285" height="209" rx="15.5" fill="none" stroke="#334155" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="614" y="0" width="286" height="210" rx="16" fill="#1E293B"/>
+    <rect x="614" y="0" width="286" height="210" rx="16" fill="rgba(15, 23, 42, 0.72)"/>
+    <rect x="634" y="20" width="38" height="3" rx="1.5" fill="url(#cGrad3)"/>
+    <text x="880" y="28" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#FBBF24" opacity="0.85">03</text>
+    <text x="634" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#F1F5F9">AI &amp; Homelab</text>
+    <text x="634" y="73" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#8090A8">Experiments &amp; Tinkering</text>
+    <text x="634" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">Tinkering with AI workflows,</text>
+    <text x="634" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">self-hosted services and fun</text>
+    <text x="634" y="141" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">weekend side projects.</text>
+    <rect x="634" y="166" width="66" height="22" rx="11" fill="rgba(124, 58, 237, 0.14)" stroke="rgba(167, 139, 250, 0.30)" stroke-width="1"/><text x="667.0" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#a78bfa">#AIAgent</text><rect x="706" y="166" width="66" height="22" rx="11" fill="rgba(52, 211, 153, 0.12)" stroke="rgba(52, 211, 153, 0.30)" stroke-width="1"/><text x="739.0" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#34D399">#Homelab</text><rect x="778" y="166" width="60" height="22" rx="11" fill="rgba(251, 191, 36, 0.12)" stroke="rgba(251, 191, 36, 0.30)" stroke-width="1"/><text x="808.0" y="181.0" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#FBBF24">#Tinker</text>
+    <rect x="614.5" y="0.5" width="285" height="209" rx="15.5" fill="none" stroke="#334155" stroke-width="1"/>
+  </g>
+</svg>
